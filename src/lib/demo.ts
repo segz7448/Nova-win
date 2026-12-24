@@ -4,7 +4,7 @@ export const demo:Snapshot={asOf:now,cursor:18429,metrics:{runs:12,tools:847,err
 {id:'orchestrator',name:'NOVA Orchestrator',role:'primary',status:'running',task:'Reconcile deployment state',model:'Qwen3 32B',tokens:'42.8k',duration:'18m 24s',cpu:38,memory:62},
 {id:'research-07',name:'Research 07',role:'worker',status:'running',task:'Compare provider latency',model:'Qwen3 4B',tokens:'18.3k',duration:'7m 12s',cpu:71,memory:44},
 {id:'builder-03',name:'Builder 03',role:'worker',status:'idle',task:'Waiting for task graph',model:'Qwen3 32B',tokens:'9.1k',duration:'2m 03s',cpu:3,memory:21},
-{id:'watchdog',name:'Watchdog',role:'system',status:'degraded',task:'Sandbox health sweep',model:'Rules',tokens:'—',duration:'continuous',cpu:12,memory:17}],events:[
+{id:'watchdog',name:'Watchdog',role:'system',status:'degraded',task:'Sandbox health sweep',model:'Rules',tokens:"n/a",duration:'continuous',cpu:12,memory:17}],events:[
 {seq:18429,time:'05:26:48',agent:'orchestrator',type:'tool',title:'docker.inspect',detail:'Inspected 6 running containers',duration:'124ms',tone:'ok'},
 {seq:18428,time:'05:26:47',agent:'research-07',type:'file',title:'Artifact created',detail:'provider-latency-report.json · 184 KB',duration:'32ms'},
 {seq:18427,time:'05:26:45',agent:'orchestrator',type:'thought',title:'Planning next action',detail:'Deployment health is stable. Verifying two stale workers before advancing.'},
